@@ -6,6 +6,8 @@ source files and the other hosting target are left intact.
 """
 
 import argparse
+import hashlib
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 import shutil
@@ -15,6 +17,7 @@ from urllib.parse import unquote, urlsplit
 SOURCE = Path(__file__).resolve().parents[1]
 OUTPUT_NAMES = {"github": "_site", "cloudflare": "_site-cloudflare"}
 PUBLIC_FILES = (
+    "guri-buruz.html", "kontaktua.html",
     "index.html", "zerbitzuak.html", "dokumentazioa.html", "ot-check.html", "segurtasun-probak.html",
     "404.html", "aviso-legal.html", "privacidad.html",
     "cookies.html", "accesibilidad.html", "security-policy.html",
@@ -80,6 +83,10 @@ def validate(output):
 
 
 def package(target):
+    manifest = json.loads((SOURCE / "scripts/catalog-manifest.json").read_text())
+    for name, digest in manifest.items():
+        require(hashlib.sha256((SOURCE / name).read_bytes()).hexdigest() == digest,
+                f"Regenerate both catalogs with scripts/catalog/build.py in mkdl.jp: {name}")
     # CLI choices and this fixed map prevent arbitrary output paths.
     output = SOURCE / OUTPUT_NAMES[target]
     inputs = [SOURCE / name for name in PUBLIC_FILES]

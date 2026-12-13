@@ -21,3 +21,8 @@ Hedapena GitHub Pages bidez egiten da. Ez da posta edo bestelako zerbitzurik ald
 
 Euskarazko orriak: index.html, zerbitzuak.html, dokumentazioa.html, ot-check.html eta segurtasun-probak.html. Estiloak: assets/zerbitzuak.css. Barlow letra-tipoaren lizentzia assets/fonts/OFL.txt fitxategian dago.
 Prezioak aldatzean, eguneratu katalogoa eta zerbitzu bakoitzaren orria, assets/MKDL-Zerbitzuak.pdf, index.md eta llms.txt. Alderatu mkdl.jp guneko prezioekin. Ez exekutatu aurreko lokalizazio-scriptak orri berrien gainean.
+
+
+## Catálogo bilingüe / Katalogo elebiduna
+
+La fuente común está en el repositorio mysthrala-kurogane-defense-labs.github.io, en scripts/catalog. Edita prices.json, es.json, eu.json y las plantillas. Desde ese repositorio, con ambos checkouts actualizados, ejecuta `python3 scripts/catalog/build.py . ../mkdl-eus` (Python 3.11+, WeasyPrint 70.0 y DejaVu Sans para generar los PDF). Revisa las dos salidas y publica ambos cambios juntos. Cada repositorio valida su manifiesto en el empaquetado. Las páginas estáticas se sirven sin dependencias.
