@@ -16,3 +16,8 @@ Erabiltzaileak euskarazko bertsioa, erakundeko biltegia eta mkdl.eus domeinuko h
 Cloudflare zona aktiboa eta web DNS erregistrorik gabe egiaztatu da.
 Wrangler autentifikazioa iraungita dago; cf saioak DNS baimenak ditu, Workers idazketa-baimenik gabe.
 Hedapena GitHub Pages bidez egiten da. Ez da posta edo bestelako zerbitzurik aldatu.
+
+## 2026-12-13
+
+Euskarazko orriak: index.html, zerbitzuak.html, dokumentazioa.html, ot-check.html eta segurtasun-probak.html. Estiloak: assets/zerbitzuak.css. Barlow letra-tipoaren lizentzia assets/fonts/OFL.txt fitxategian dago.
+Prezioak aldatzean, eguneratu katalogoa eta zerbitzu bakoitzaren orria, assets/MKDL-Zerbitzuak.pdf, index.md eta llms.txt. Alderatu mkdl.jp guneko prezioekin. Ez exekutatu aurreko lokalizazio-scriptak orri berrien gainean.

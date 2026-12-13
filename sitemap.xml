@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mkdl.eus/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -37,5 +37,21 @@
   <url>
     <loc>https://mkdl.eus/security-policy.html</loc>
     <lastmod>2026-10-25</lastmod>
+  </url>
+  <url>
+    <loc>https://mkdl.eus/zerbitzuak.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://mkdl.eus/dokumentazioa.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://mkdl.eus/ot-check.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://mkdl.eus/segurtasun-probak.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
