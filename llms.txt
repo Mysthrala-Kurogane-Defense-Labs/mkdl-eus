@@ -1,12 +1,17 @@
-# MKDL | Industria-zibersegurtasuna
+# MKDL · Zerbitzuak eta prezioak
 
-Elgoibar · Gipuzkoa · mysthrala@mkdl.eus
+mysthrala@mkdl.eus
 
-[Zerbitzuak eta prezioak](https://mkdl.eus/zerbitzuak.html) · [Katalogoa euskaraz](https://mkdl.eus/assets/MKDL-Zerbitzuak.pdf)
+- [Hasiera](https://mkdl.eus/)
+- [Zerbitzuak](https://mkdl.eus/zerbitzuak.html)
+- [Dokumentazioa](https://mkdl.eus/dokumentazioa.html)
+- [OT Check](https://mkdl.eus/ot-check.html)
+- [Softwarea](https://mkdl.eus/segurtasun-probak.html)
+- [Guri buruz](https://mkdl.eus/guri-buruz.html)
+- [Kontaktua](https://mkdl.eus/kontaktua.html)
+- [PDF](https://mkdl.eus/assets/MKDL-Zerbitzuak.pdf)
 
-Prezio orientagarriak, proiektuko.
-
-## [Dokumentuen berrikuspena](https://mkdl.eus/dokumentazioa.html)
+## Dokumentuen berrikuspena
 
 Bezeroak zibersegurtasunari buruzko frogak eskatu dizkizu. Zer erantzun dezakezu dituzun dokumentuekin?
 
@@ -14,7 +19,7 @@ Bezeroak zibersegurtasunari buruzko frogak eskatu dizkizu. Zer erantzun dezakezu
 
 Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi udalerritan joan-etorria barne dago.
 
-## [OT Check](https://mkdl.eus/ot-check.html)
+## OT Check
 
 Lantegiko prozesu bat berrikusi nahi duzu, lehentasunak ezartzeko eta hornitzaileei zer eskatu zehazteko.
 
@@ -24,7 +29,7 @@ Lantegiko prozesu bat berrikusi nahi duzu, lehentasunak ezartzeko eta hornitzail
 
 Prezioak zentro bakarrerako dira. Bi asteko epea bisita egin eta adostutako dokumentu guztiak jaso ondoren hasten da. Joan-etorriak aparte aurrekontatzen dira.
 
-## [Softwarearen segurtasun-probak](https://mkdl.eus/segurtasun-probak.html)
+## Softwarearen segurtasun-probak
 
 Bertsio berri bat prest duzu edo erosle batek segurtasun-txostena eskatu dizu. Zein proba behar duzu?
 
@@ -35,32 +40,14 @@ Bertsio berri bat prest duzu edo erosle batek segurtasun-txostena eskatu dizu. Z
 
 Bertsio jakin baterako probak, ingurune isolatu batean eta idatzizko baimenarekin. Produkzioko sistemak eta benetako makinak kanpo geratzen dira.
 
-[Adibide sintetikoa gaztelaniaz](https://mkdl.eus/muestra-ot-check.html) · [Kontaktua](https://mkdl.eus/#contacto)
+[OT Check · PDF](https://mkdl.eus/assets/MKDL_Ejemplo_Informe_Gerencia.pdf)
+[OT Check · HTML](https://mkdl.eus/muestra-ot-check.html)
+[Privacidad](https://mkdl.eus/privacidad.html)
+[Seguridad](https://mkdl.eus/security-policy.html)
+[Mapa del sitio](https://mkdl.eus/sitemap.xml)
 
-## Sitio
-
-- [Presentación en Markdown](https://mkdl.eus/index.md)
-- [Inicio](https://mkdl.eus/)
-- [Servicio, entregas y método](https://mkdl.eus/#servicio)
-- [Tres situaciones simuladas](https://mkdl.eus/#ejemplo)
-- [Muestra sintética y fuentes](https://mkdl.eus/muestra-ot-check.html)
-- [Aviso legal](https://mkdl.eus/aviso-legal.html)
-- [Privacidad](https://mkdl.eus/privacidad.html)
-- [Cookies](https://mkdl.eus/cookies.html)
-- [Accesibilidad](https://mkdl.eus/accesibilidad.html)
-- [Seguridad](https://mkdl.eus/security-policy.html)
-- [Mapa del sitio](https://mkdl.eus/sitemap.xml)
-- Contacto: mysthrala@mkdl.eus
-
-Los ejemplos son sintéticos y no acreditan clientes, pilotos ni resultados. Las credenciales individuales se distinguen de las fuentes públicas sobre un programa formativo o el resultado de un equipo.
-
-## Recursos públicos
+Los ejemplos son ficticios. La información pública no autoriza el acceso a otros sistemas.
 
 - [Guías para empresas y equipos técnicos](https://github.com/Mysthrala-Kurogane-Defense-Labs/kurogane-docs)
 - [Laboratorios sintéticos locales](https://github.com/Mysthrala-Kurogane-Defense-Labs/kurogane-labs)
 - [Contrato y validación de eventos; sin transporte HTTP](https://github.com/Mysthrala-Kurogane-Defense-Labs/kurogane-satellite-sdk)
-
-
-## Uso del contenido público
-
-La titular permite indexación, uso para respuestas y entrenamiento del contenido público de mkdl.eus, según robots.txt. Esta preferencia no concede acceso a otros hosts, al producto, a cuentas o a datos de clientes. Las condiciones técnicas de acceso de Cloudflare se gestionan por separado.

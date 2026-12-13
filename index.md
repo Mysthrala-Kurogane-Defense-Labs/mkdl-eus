@@ -1,12 +1,17 @@
-# MKDL | Industria-zibersegurtasuna
+# MKDL · Zerbitzuak eta prezioak
 
-Elgoibar · Gipuzkoa · mysthrala@mkdl.eus
+mysthrala@mkdl.eus
 
-[Zerbitzuak eta prezioak](https://mkdl.eus/zerbitzuak.html) · [Katalogoa euskaraz](https://mkdl.eus/assets/MKDL-Zerbitzuak.pdf)
+- [Hasiera](https://mkdl.eus/)
+- [Zerbitzuak](https://mkdl.eus/zerbitzuak.html)
+- [Dokumentazioa](https://mkdl.eus/dokumentazioa.html)
+- [OT Check](https://mkdl.eus/ot-check.html)
+- [Softwarea](https://mkdl.eus/segurtasun-probak.html)
+- [Guri buruz](https://mkdl.eus/guri-buruz.html)
+- [Kontaktua](https://mkdl.eus/kontaktua.html)
+- [PDF](https://mkdl.eus/assets/MKDL-Zerbitzuak.pdf)
 
-Prezio orientagarriak, proiektuko.
-
-## [Dokumentuen berrikuspena](https://mkdl.eus/dokumentazioa.html)
+## Dokumentuen berrikuspena
 
 Bezeroak zibersegurtasunari buruzko frogak eskatu dizkizu. Zer erantzun dezakezu dituzun dokumentuekin?
 
@@ -14,7 +19,7 @@ Bezeroak zibersegurtasunari buruzko frogak eskatu dizkizu. Zer erantzun dezakezu
 
 Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi udalerritan joan-etorria barne dago.
 
-## [OT Check](https://mkdl.eus/ot-check.html)
+## OT Check
 
 Lantegiko prozesu bat berrikusi nahi duzu, lehentasunak ezartzeko eta hornitzaileei zer eskatu zehazteko.
 
@@ -24,7 +29,7 @@ Lantegiko prozesu bat berrikusi nahi duzu, lehentasunak ezartzeko eta hornitzail
 
 Prezioak zentro bakarrerako dira. Bi asteko epea bisita egin eta adostutako dokumentu guztiak jaso ondoren hasten da. Joan-etorriak aparte aurrekontatzen dira.
 
-## [Softwarearen segurtasun-probak](https://mkdl.eus/segurtasun-probak.html)
+## Softwarearen segurtasun-probak
 
 Bertsio berri bat prest duzu edo erosle batek segurtasun-txostena eskatu dizu. Zein proba behar duzu?
 
@@ -34,5 +39,3 @@ Bertsio berri bat prest duzu edo erosle batek segurtasun-txostena eskatu dizu. Z
 - Zuzenketen egiaztapena · 1.250 € + BEZa · Aste bat gehiago. Aukerakoa. Jatorrizko txosteneko bost aurkikuntza berrikusiko ditugu gehienez, txanda bakarrean. Bertsio zuzendua prest dagoenean hasten da. Egoera berria eranskin batean jasotzen da.
 
 Bertsio jakin baterako probak, ingurune isolatu batean eta idatzizko baimenarekin. Produkzioko sistemak eta benetako makinak kanpo geratzen dira.
-
-[Adibide sintetikoa gaztelaniaz](https://mkdl.eus/muestra-ot-check.html) · [Kontaktua](https://mkdl.eus/#contacto)
