@@ -1,0 +1,21 @@
+TXANTILOIA · LANTEGIAN ERABILTZEKO
+
+Erregistroaren zatia partekatzeko baimena
+Bete orri bana partekatuko den zati bakoitzeko. Ordeztu kortxete artekoa edo idatzi «Ez dagokio». Gorde orria lantegian, daturik edo gakorik erantsi gabe. Kontratuak eta eranskinek indarrean jarraitzen dute.
+1. Jatorrizko agiriak erakutsi aurretik
+Enkargua eta helburua  [erreferentzia eta erantzun beharreko galdera]
+Baimendutako pertsonak  [nork ikusiko duen jatorrizkoa, nork jasoko duen zatia eta zertarako]
+Aurretiko akordioak  [konfidentzialtasuna eta, hala badagokio, datuak tratatzeko eranskina]
+2. Zer atera daitekeen lantegitik
+Jatorria  [ekipoa, ataza, erregistroa eta aldi zehatza]
+Edukia  [baimendutako lerroak eta eremuak, baztertutakoak eta ezkutatutako datuak]
+Baimendutako kopiak  [kopurua, arduraduna eta baimendutako kokalekua]
+Trukea  [kanal zifratua, hartzailearen egiaztapena eta data]
+Gorabeherak  [nori jakinarazi behar zaion berehala eta zein kanaletatik]
+Eredu honetan ezin da adimen artifizialik erabili frogekin. Erosleari ezer bidali aurretik, erantzuna, eranskina eta hartzailea bereiz onartu behar dira.
+Lantegiaren erabakia  [baimena eman edo ukatu, arduraduna, data eta erabakiaren erreferentzia]
+3. Enkargua itxi eta gero egiaztatzea
+Ereduaren arabera, laneko kopiak itxieratik 90 egun naturalera ezabatuko dira. Bete datuak tratatzeko enkarguan itzultzeko edo ezabatzeko emandako jarraibideak eta legezko betebeharrak.
+Itxiera  [data, arduraduna eta kopiak ezabatzeko edo itzultzeko aurreikusitako data]
+Idatzizko berrespena  [ekintza, data, arduraduna eta egiaztagiriaren erreferentzia]
+Salbuespenak  [zer gordeko den bereiz, lege-oinarria edo erreklamazioa eta epea]
