@@ -1,7 +1,7 @@
 A04 · AURREKONTU-ESKAERA
 
 Leheneratze-proba
-Bi prezio eta bi data eskatzen ditugu. Eskaera honek ez du sarbiderik edo esku hartzeko baimenik ematen. Fase bakoitzerako idatzizko baimen bereizia behar da.
+Zehaztu fase bakoitzaren prezioa eta noiz entregatuko duzun plana, noiz egingo duzun proba eta noiz entregatuko duzun akta sinatua. Eskaera honek ez du sarbiderik edo esku hartzeko baimenik ematen. Fase bakoitzerako idatzizko baimen bereizia behar da.
 1. Lantegiak bete beharreko datuak
 Hartzailea  [mantentzailea edo fabrikatzailea eta harremanetarako pertsona]
 Igorlea  [lantegia, harremanetarako pertsona eta eskaeraren erreferentzia]
@@ -16,7 +16,7 @@ Baldintzak  [ingurune isolatua edo onartua, ekoizpenaren mugak eta proba eteteko
 3. Hornitzaileari eskatutako eskaintza
 Zehaztu baliabideak, lizentziak, mendekotasunak, hasierako egoerara itzultzeko modua eta bazterketak. Banakatu joan-etorriak eta zergak, gastuak bi faseetan errepikatu gabe.
 Prestaketa  [guztizko prezioa, plana entregatzeko data eta arduraduna]
-Aukerako proba  [guztizko prezioa akta barne, probaren data eta akta entregatzeko data]
+Aukerako proba  [guztizko prezioa akta barne, probaren data eta akta sinatua entregatzeko data]
 Gastuak eta bazterketak  [banakapena, baldintzak eta eskaintzaren indarraldia]
 Lantegiaren muga, BEZik gabe (aukerakoa)  [bi faseen eta joan-etorriaren gehieneko zenbateko osoa]
 Lantegiak muga bat adierazi badu, baieztatu bi faseen, aktaren eta joan-etorriaren guztizko prezioa muga horren barruan dagoen.
