@@ -1,28 +1,18 @@
 # MKDL euskaraz
 
-Euskarazko landing-a: https://mkdl.eus/.
-Jatorria: Mysthrala-Kurogane-Defense-Labs/mysthrala-kurogane-defense-labs.github.io.
-Diseinua eta marka mantendu dira. Lege-orriak eta adibideko dokumentuak gaztelaniaz daude, esteketan adierazita.
+[mkdl.eus](https://mkdl.eus/) webguneak dokumentuen berrikuspena, OT Check eta softwarearen segurtasun-probak azaltzen ditu. Kontsultak eta aurrekontu-eskaerak onartzen dira. Enkargu bakoitza idatziz baieztatzen da, irismena, lana egiteko aukera eta estaldura profesionala kontuan hartuta.
 
-## Argitaratzea
+## Edukia eta marka
 
-GitHub Pages, main adarreko Actions workflow-aren bidez. Cloudflare DNS.
-`py -3 scripts/package-site.py --target github` komandoak fitxategi publikoak, estekak eta aingurak egiaztatzen ditu.
-`wrangler.jsonc` prestaketa alternatiboa da; ez da ekoizpeneko hedapena.
+Lege-orriak, baldintzak, erantzunaren adibidea eta zuzendaritzarako laburpena euskaraz daude. OT Check zerbitzuaren txosten osoa eta adibideetako fitxategiak gaztelaniaz daude. Zerbitzuen katalogoa euskaraz dago, `assets/MKDL-Zerbitzuak.pdf` fitxategian. Goiburuko MKDL siglak behin-behinekoak dira. Jatorrizko logotipo osoa orri-oinean dago. Barlow letra-tipoaren lizentzia `assets/fonts/OFL.txt` fitxategian dago.
 
-## 2026-11-05
+## Aldaketak eta egiaztapenak
 
-Erabiltzaileak euskarazko bertsioa, erakundeko biltegia eta mkdl.eus domeinuko hedapena baimendu ditu.
-Cloudflare zona aktiboa eta web DNS erregistrorik gabe egiaztatu da.
-Wrangler autentifikazioa iraungita dago; cf saioak DNS baimenak ditu, Workers idazketa-baimenik gabe.
-Hedapena GitHub Pages bidez egiten da. Ez da posta edo bestelako zerbitzurik aldatu.
+Bi webguneen iturriak mkdl.jp gunearen biltegiko `scripts/catalog/` direktorioan daude. Editatu `eu.json`, `eu/` karpetako testuak eta bi hizkuntzetako txantiloiak. Prezioak `prices.json` fitxategian daude. Jarraitu [bi webguneak sortzeko eta egiaztatzeko urratsei](README.md). Ez erabili lokalizazio-script zaharrak.
 
-## 2026-12-13
+```powershell
+py -3 scripts/package-site.py --target github
+py -3 scripts/package-site.py --target cloudflare
+```
 
-Euskarazko orriak: index.html, zerbitzuak.html, dokumentazioa.html, ot-check.html eta segurtasun-probak.html. Estiloak: assets/zerbitzuak.css. Barlow letra-tipoaren lizentzia assets/fonts/OFL.txt fitxategian dago.
-Prezioak aldatzean, eguneratu katalogoa eta zerbitzu bakoitzaren orria, assets/MKDL-Zerbitzuak.pdf, index.md eta llms.txt. Alderatu mkdl.jp guneko prezioekin. Ez exekutatu aurreko lokalizazio-scriptak orri berrien gainean.
-
-
-## Catálogo bilingüe / Katalogo elebiduna
-
-La fuente común está en el repositorio mysthrala-kurogane-defense-labs.github.io, en scripts/catalog. Edita prices.json, es.json, eu.json y las plantillas. Desde ese repositorio, con ambos checkouts actualizados, ejecuta `python3 scripts/catalog/build.py . ../mkdl-eus` (Python 3.11+, WeasyPrint 70.0 y DejaVu Sans para generar los PDF). Revisa las dos salidas y publica ambos cambios juntos. Cada repositorio valida su manifiesto en el empaquetado. Las páginas estáticas se sirven sin dependencias.
+Tokiko egiaztapenak ez du webgunea argitaratzen. GitHub Pages zerbitzuak `main` adarreko workflow-a erabiltzen du.
