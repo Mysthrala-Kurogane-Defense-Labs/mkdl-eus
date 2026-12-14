@@ -8,7 +8,7 @@ Lege-orriak, baldintzak, erantzunaren adibidea eta zuzendaritzarako laburpena eu
 
 ## Aldaketak eta egiaztapenak
 
-Dokumentuen berrikuspenaren ZIP fitxategiko 03 karpetan lantegiak baimena eta itxiera jasotzeko orria du, DOCX eta TXT formatuetan. OT Check zerbitzuaren A04 karpetan aurrekontua eskatzeko eredua dago, Word formatuan eta testu arruntean. Jarraipenaren azken zutabean adostutako berrikuspen-data idatz daiteke. Bete Wordeko baimen-orriaren 14 eremuak eta A04 ereduaren 12 eremuak tokiko kopia batean fikziozko datuekin eta egiaztatu aldaketak gorde direla fitxategia berriro irekitzean. Softwarearen 03 karpetan EJ-SW-002 kasua, haren CSV erregistroa eta C-02 puntuaren egiaztapena daude. EJ-SW-001 kasuak bere eranskina du.
+Dokumentuen berrikuspenaren ZIP fitxategiko 03 karpetan lantegiak baimena eta itxiera jasotzeko orria du, DOCX eta TXT formatuetan. OT Check zerbitzuaren A04 karpetan aurrekontua eskatzeko eredua dago, Word formatuan eta testu arruntean. Jarraipenaren azken zutabean adostutako berrikuspen-data idatz daiteke. Bete Wordeko baimen-orriaren 14 eremuak eta A04 ereduaren 13 eremuak tokiko kopia batean fikziozko datuekin eta egiaztatu aldaketak gorde direla fitxategia berriro irekitzean. Softwarearen 03 karpetan EJ-SW-002 kasua, haren CSV erregistroa eta C-02 puntuaren egiaztapena daude. EJ-SW-001 kasuak bere eranskina du.
 
 Bi webguneen iturriak mkdl.jp gunearen biltegiko `scripts/catalog/` direktorioan daude. OT Check txostenaren itzulpena `ot-eu.json` fitxategian dago. Editatu `eu.json`, `eu/` karpetako testuak eta bi hizkuntzetako txantiloiak. Prezioak `prices.json` fitxategian daude. Jarraitu [bi webguneak sortzeko eta egiaztatzeko urratsei](README.md). Ez erabili lokalizazio-script zaharrak.
 
