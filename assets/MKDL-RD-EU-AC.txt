@@ -6,6 +6,7 @@ Erabili orri bana jatorrizko agiri eta aurreikusitako zati bakoitzeko. Bete atal
 Enkargua eta helburua  [jatorrizkoaren erreferentzia, ekipoa, aldia, ikusgai dauden eremuak eta galdera]
 Baimendutako pertsonak  [nork ikusiko duen jatorrizkoa, nork jasoko duen zatia eta zertarako]
 Aurretiko akordioak  [konfidentzialtasuna eta, hala badagokio, datuak tratatzeko eranskina]
+Ezabaketaren jarraipena  [sinatzean, zehaztu nork eskatuko duen datuak ezabatu edo itzuli izanaren egiaztagiria]
 Jatorrizkoa ikusteko baimena  [eman edo ukatu, arduraduna, data eta erabakiaren erreferentzia]
 2. Zer atera daitekeen lantegitik
 Jatorria  [ekipoa, ataza, erregistroa eta aldi zehatza]
@@ -16,7 +17,7 @@ PGP hatz-markak  [telefonoz erkaturiko gako publikoen hatz-markak, emaitza eta d
 Posta zifratuaren proba  [datu kaltegabeen bidalketa eta harrera, emaitza eta data]
 Gorabeherak  [nori jakinarazi behar zaion berehala eta zein kanaletatik]
 Eredu honetan ezin da adimen artifizialik erabili frogekin.
-Zatia ikusteko baimena  [eman edo ukatu, arduraduna, data eta erreferentzia]
+Zatia ikusteko baimena  [zuzendaritzak hartzaileari zatia bidaltzea baimendu edo ukatu, arduraduna, data eta erreferentzia]
 3. Erosleari bidali aurretik
 Bidalketa  [hartzailea, erantzunaren bertsioa, eranskinaren izena eta bertsio zehatza]
 Zuzendaritzaren azken erabakia  [bidalketa onartu edo baztertu, arduraduna, data eta erreferentzia]
