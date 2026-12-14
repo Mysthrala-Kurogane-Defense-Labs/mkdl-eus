@@ -11,6 +11,8 @@ Jatorria  [ekipoa, ataza, erregistroa eta aldi zehatza]
 Edukia  [baimendutako lerroak eta eremuak, baztertutakoak eta ezkutatutako datuak]
 Baimendutako kopiak  [kopurua, arduraduna eta baimendutako kokalekua]
 Trukea  [kanal zifratua, hartzailearen egiaztapena eta data]
+PGP hatz-markak  [telefonoz erkaturiko gako publikoen hatz-markak, emaitza eta data]
+Posta zifratuaren proba  [datu kaltegabeen bidalketa eta harrera, emaitza eta data]
 Gorabeherak  [nori jakinarazi behar zaion berehala eta zein kanaletatik]
 Eredu honetan ezin da adimen artifizialik erabili frogekin.
 Zatia ikusteko baimena  [eman edo ukatu, arduraduna, data eta erreferentzia]
