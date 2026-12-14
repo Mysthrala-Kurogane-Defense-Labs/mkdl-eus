@@ -4,6 +4,8 @@ from pathlib import Path
 import html
 
 root = Path(__file__).resolve().parents[1]
+if (root / "scripts/catalog-manifest.json").exists():
+    raise SystemExit("Legacy migration. Use scripts/catalog/build.py in the mkdl.jp repository.")
 translations = '''MKDL | OT Check, industria-prozesu baten azterketa
 Edukira joan
 OT Check
