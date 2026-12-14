@@ -18,4 +18,6 @@ Zehaztu baliabideak, lizentziak, mendekotasunak, hasierako egoerara itzultzeko m
 Prestaketa  [guztizko prezioa, plana entregatzeko data eta arduraduna]
 Aukerako proba  [guztizko prezioa akta barne, probaren data eta akta entregatzeko data]
 Gastuak eta bazterketak  [banakapena, baldintzak eta eskaintzaren indarraldia]
+Lantegiaren muga, BEZik gabe (aukerakoa)  [bi faseen eta joan-etorriaren gehieneko zenbateko osoa]
+Lantegiak muga bat adierazi badu, baieztatu bi faseen, aktaren eta joan-etorriaren guztizko prezioa muga horren barruan dagoen.
 Aktan zehaztu makina, bertsioa, ingurunea, data eta parte-hartzaileak. Jaso zer leheneratu den, neurtutako denbora, egiaztapenak, gorabeherak, irizpide bakoitzaren emaitza eta baliozkotzailearen sinadura.
