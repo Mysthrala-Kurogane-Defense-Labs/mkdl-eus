@@ -12,9 +12,12 @@ Edukia  [baimendutako lerroak eta eremuak, baztertutakoak eta ezkutatutako datua
 Baimendutako kopiak  [kopurua, arduraduna eta baimendutako kokalekua]
 Trukea  [kanal zifratua, hartzailearen egiaztapena eta data]
 Gorabeherak  [nori jakinarazi behar zaion berehala eta zein kanaletatik]
-Eredu honetan ezin da adimen artifizialik erabili frogekin. Erosleari ezer bidali aurretik, erantzuna, eranskina eta hartzailea bereiz onartu behar dira.
-Lantegiaren erabakia  [baimena eman edo ukatu, arduraduna, data eta erabakiaren erreferentzia]
-3. Enkargua itxi eta gero egiaztatzea
+Eredu honetan ezin da adimen artifizialik erabili frogekin.
+Zatia ikusteko baimena  [eman edo ukatu, arduraduna, data eta erreferentzia]
+3. Erosleari bidali aurretik
+Bidalketa  [hartzailea, erantzunaren bertsioa, eranskinaren izena eta bertsio zehatza]
+Zuzendaritzaren azken erabakia  [bidalketa onartu edo baztertu, arduraduna, data eta erreferentzia]
+4. Enkargua itxi eta gero egiaztatzea
 Ereduaren arabera, laneko kopiak itxieratik 90 egun naturalera ezabatuko dira. Bete datuak tratatzeko enkarguan itzultzeko edo ezabatzeko emandako jarraibideak eta legezko betebeharrak.
 Itxiera  [data, arduraduna eta kopiak ezabatzeko edo itzultzeko aurreikusitako data]
 Idatzizko berrespena  [ekintza, data, arduraduna eta egiaztagiriaren erreferentzia]
