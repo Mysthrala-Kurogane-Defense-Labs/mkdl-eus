@@ -14,5 +14,5 @@ Kostua guztira  [eskaintzen batura eta gehieneko aurrekontua]
 Hitzartutako datak  [plana, proba eta akta sinatuaren entrega]
 Epeak  [barne-onarpena eta erosleari erantzuteko azken eguna]
 3. Bazkideentzako proposamena
-Erabakia  [akta erabili, argibideak eskatu edo gastua proposatu, arrazoia, arduraduna eta data]
+Erabakia  [akta erabili, argibideak eskatu, gastua proposatu edo erosketa baztertu edo atzeratu kostuagatik, epeagatik edo irismenagatik. Adierazi arrazoia, arduraduna eta data]
 Fitxak ez du lanik baimentzen. Prestaketa eta proba bereizita baimendu behar dira. Huts egindako probak ez du leheneratzea frogatzen.

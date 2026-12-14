@@ -1,0 +1,20 @@
+ESKAINTZA-ESKAERA · EZ DU SARBIDERIK BAIMENTZEN
+
+A02 · Laguntzarako sarbidea
+Eskatu hornitzaile bakoitzari bere zatia soilik. Bereizi erregistroen egiaztapena eta aldaketen aurrekontua. Ez erantsi kredentzialik edo barne-txostenik.
+1. Irismena eta arduradunak
+Hartzailea  [enpresa, solaskidea eta aurrekontuan jaso beharreko zatia]
+Lantegia  [solaskidea, eskaeraren erreferentzia, makina eta prozesua]
+Epeak  [eskaintza jasotzeko eta lana entregatzeko azken egunak]
+Lanaren banaketa  [mantentze-taldeko solaskidea, fabrikatzailea, informatika eta bakoitzaren mugak]
+Eskuragarri dauden datuak  [baimendutako erreferentziak, aztertutako aldia eta falta dena]
+M-01 adibidean, OR24 A02ri dagokio. E11 esportazioak ez du iraungitze-data jasotzen. Zehaztu zer falta den egiaztatzeko. Ez errepikatu A01en jasotako AS05en konfigurazioaren kontserbazioa.
+2. Eskaintza eta onartzeko irizpidea
+Lana eta kostua  [erregistroak alderatzeko eta proposatutako aldaketa bakoitzerako prezioa eta epea]
+Onartzeko froga  [identitatea, tiketa, onarpena, adostutako tartea, itxiera eta salbuespenak]
+Jaso desadostasunak eta falta diren erregistroak. Esku hartu aurretik, adostu lantegiarekin nola eutsi laguntza-zerbitzuari.
+3. Esku hartu aurreko baldintzak
+Ekoizpenean duen eragina  [linea gelditu gabe beha daitekeena, mugak, tartea eta ordezko laguntza]
+Eskaintza osoa  [zenbatekoa BEZik gabe, joan-etorria, mendekotasunak, salbuespenak eta indarraldia]
+Baimen bereizia  [nork onartu behar duen, irismena eta eskatuko den idatzizko baimenaren erreferentzia]
+Eskaera honek eta prezioa onartzeak ez dute sarbiderik edo aldaketarik baimentzen. Esku hartu aurretik lantegiaren idatzizko baimen bereizia behar da.

@@ -1,0 +1,20 @@
+ESKAINTZA-ESKAERA · EZ DU SARBIDERIK BAIMENTZEN
+
+A01 · Kopiak gordetzea
+Erantsi hornitzaileari dagozkion objektuen katalogoa. Bereizi objektu bakoitzean zer dagoen gordeta eta zer falta den. Kopia gordetzeak ez du frogatzen makina leheneratu daitekeenik.
+1. Irismena eta arduradunak
+Hartzailea  [enpresa, solaskidea eta aurrekontuan jaso beharreko zatia]
+Lantegia  [solaskidea, eskaeraren erreferentzia, makina eta prozesua]
+Epeak  [eskaintza jasotzeko eta lana entregatzeko azken egunak]
+Erantsitako katalogoa  [izena, berrikuspena, objektuen kodeak, arduraduna eta loturak]
+Abiapuntua  [eskura dauden kopiak, egiaztatu beharreko bertsioak eta gabeziak]
+M-01 adibidean, AS05ek konfigurazioa hartzen du. OR24ren identitatea eta baimena A02ri dagozkio soilik. Bi kopia bat ez badatoz, argitu ingeniaritzarekin eta fabrikatzailearekin zein den baliozkoa.
+2. Eskaintza objektuka
+Lana eta kostua  [balioztatzea, bilaketa, esportazioa edo berreraikuntza, prezioa eta epea objektuka]
+Onartzeko froga  [paketea, bertsioa, bateragarritasuna, metodoa, kokapena, zaintzailea eta akta sinatua]
+Zehaztu zer geratu den irekita eta nork egiaztatuko duen. Ez gainidatzi kopiarik. Leheneratze-probak beste eskaera bat eta beste baimen bat behar ditu.
+3. Esku hartu aurreko baldintzak
+Ekoizpenean duen eragina  [linea gelditu gabe beha daitekeena, mugak, tartea eta ordezko laguntza]
+Eskaintza osoa  [zenbatekoa BEZik gabe, joan-etorria, mendekotasunak, salbuespenak eta indarraldia]
+Baimen bereizia  [nork onartu behar duen, irismena eta eskatuko den idatzizko baimenaren erreferentzia]
+Eskaera honek eta prezioa onartzeak ez dute sarbiderik edo aldaketarik baimentzen. Esku hartu aurretik lantegiaren idatzizko baimen bereizia behar da.
