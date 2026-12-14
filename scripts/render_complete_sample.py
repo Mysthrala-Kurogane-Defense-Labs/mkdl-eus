@@ -95,7 +95,8 @@ main+='<p><a href="assets/MKDL_Decisiones_y_Plan.pdf" download>Decisión y recur
 main+='<p>Tablas editables para hoja de cálculo: '+', '.join('<a href="assets/'+name+'" download>'+label+' (CSV)</a>' for name,label in csv_labels.items())+'.</p></main>'
 html=head+header+main+footer
 assert not re.search('[\u2013\u2014]',html)
-(ROOT/'muestra-ot-check.html').write_text(html,encoding='utf-8',newline='\n')
+# Only regenerate the downloadable files here. The bilingual catalog builder
+# in the mkdl.jp repository owns the public HTML for both sites.
 
 from reportlab import rl_config
 from reportlab.lib import colors

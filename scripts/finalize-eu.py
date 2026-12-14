@@ -1,6 +1,8 @@
 from pathlib import Path
 import subprocess
 root = Path(__file__).resolve().parents[1]
+if (root / "scripts/catalog-manifest.json").exists():
+    raise SystemExit("Legacy migration. Use scripts/catalog/build.py in the mkdl.jp repository.")
 for name in subprocess.check_output(['git', 'ls-files'], cwd=root, text=True).splitlines():
     p = root / name
     if p.exists() and (p.suffix in {'.html', '.md', '.txt', '.xml', '.py'} or name == '.gitignore'):
