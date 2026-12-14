@@ -51,6 +51,13 @@ Proba aukeratu aurretik, argitu zer txosten eskatzen duen erosleak zure software
 
 Bertsio jakin baterako probak, ingurune isolatu batean eta idatzizko baimenarekin. Produkzioko sistemak eta benetako makinak kanpo geratzen dira.
 
+## Fikziozko kasuak
+
+- [Zuzendaritzarako barne-txostena · PDF](https://mkdl.eus/assets/adibidea-barne-txostena.pdf) · [Tailerrerako barne-txostena duen pakete osoa · ZIP](https://mkdl.eus/assets/MKDL-RD-EU.zip)
+- [Zuzendaritzak berrikusteko erantzun-zirriborroa · DOCX](https://mkdl.eus/assets/adibidea-erantzuna.docx)
+- [OT Check · Laburpena eta plana · PDF](https://mkdl.eus/assets/MKDL-OT-EU.pdf) · [OT Check eranskinekin · ZIP](https://mkdl.eus/assets/MKDL-OT-EU.zip)
+- [Software-txostena · PDF](https://mkdl.eus/assets/MKDL-SW-EU.pdf) · [Softwarea, erregistroa eta aukerako eranskina · ZIP](https://mkdl.eus/assets/MKDL-SW-EU.zip)
+
 [OT Check · PDF gaztelaniaz](https://mkdl.eus/assets/MKDL_Ejemplo_Informe_Gerencia.pdf)
 [Gunearen mapa](https://mkdl.eus/sitemap.xml)
 
