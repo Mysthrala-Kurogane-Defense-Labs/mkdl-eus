@@ -1,0 +1,21 @@
+A04 · AURREKONTU-ESKAERA
+
+Leheneratze-proba
+Bi prezio eta bi data eskatzen ditugu. Eskaera honek ez du sarbiderik edo esku hartzeko baimenik ematen. Fase bakoitzerako idatzizko baimen bereizia behar da.
+1. Lantegiak bete beharreko datuak
+Hartzailea  [mantentzailea edo fabrikatzailea eta harremanetarako pertsona]
+Igorlea  [lantegia, harremanetarako pertsona eta eskaeraren erreferentzia]
+Makina edo zerbitzua  [identifikatzailea eta hornitzaile honi dagokion lana]
+Epeak  [eskaintza jasotzeko eta akta eskuratzeko azken egunak]
+Aurreko proba  [halakorik badago, data, aktaren erreferentzia eta frogatzeke dagoena]
+2. Probak zer frogatu behar duen
+Leheneratzea  [datuak eta funtzioak, abiapuntuko bertsioa eta gehieneko galera onargarria]
+Gehieneko denbora  [onartutako iraupena eta neurketaren hasiera eta amaiera]
+Onarpena  [erosleak eskatutako emaitza eta nola eta nork egiaztatuko duen]
+Baldintzak  [ingurune isolatua edo onartua, ekoizpenaren mugak eta proba eteteko irizpideak]
+3. Hornitzaileari eskatutako eskaintza
+Zehaztu baliabideak, lizentziak, mendekotasunak, hasierako egoerara itzultzeko modua eta bazterketak. Banakatu joan-etorriak eta zergak, gastuak bi faseetan errepikatu gabe.
+Prestaketa  [guztizko prezioa, plana entregatzeko data eta arduraduna]
+Aukerako proba  [guztizko prezioa akta barne, probaren data eta akta entregatzeko data]
+Gastuak eta bazterketak  [banakapena, baldintzak eta eskaintzaren indarraldia]
+Aktan zehaztu makina, bertsioa, ingurunea, data eta parte-hartzaileak. Jaso zer leheneratu den, neurtutako denbora, egiaztapenak, gorabeherak, irizpide bakoitzaren emaitza eta baliozkotzailearen sinadura.

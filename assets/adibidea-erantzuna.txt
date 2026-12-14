@@ -1,10 +1,10 @@
 Fikziozko adibidea   /   EJ-RD-001   /   2026/11/26
 Erosleari erantzuteko zirriborroa
-Zuzendaritzak berrikusteko. Ez bidali benetako froga gisa.
+Zuzendaritzak berrikusteko. Ez bidali benetako froga gisa. Erabili erreferentzia neutroa gaian, ekipoari edo atazari buruzko daturik gabe.
 
 Nori  Bezeroaren erosketa-sailari
 Nork  Tailerreko zuzendaritzak
-Gaia  FICHEROS-01 ekipoko kopien erregistroa eta datuen berreskurapena
+Gaia  [Erreferentzia] eskaerari erantzuna
 
 Egun on,
 
