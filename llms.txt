@@ -26,7 +26,7 @@ Kontsultak eta aurrekontu-eskaerak onartzen ditut. Enkargu bakoitza idatziz baie
 
 Erantzun editagarria prestatuko dut zure bezeroarentzat, eta zuzendaritzarako txosten batean bereiziko ditut egiaztatutakoa eta argitzeke dagoena.
 
-- Bezeroarentzako erantzuna · 1.950 €-tik + BEZa · Lehen entrega gehienez 10 lanegunetan, berrikuspen-bisita egin eta adostutako dokumentu guztiak jaso ondoren. · Eskaera bat eta lantegi bat. Erantzun editagarria eta zuzendaritzarako txostena, egiaztatutakoa eta argitzeke dagoena bereizita.
+- Bezeroarentzako erantzuna · 1.950 €-tik + BEZa · Lehen entrega gehienez 10 lanegunetan, bisita amaitu, azken jatorrizko agiria aztertu eta beharrezko zati baimenduak jaso ondoren. · Eskaera bat eta lantegi bat. Erantzun editagarria eta zuzendaritzarako txostena, egiaztatutakoa eta argitzeke dagoena bereizita.
 
 Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi udalerritan joan-etorria barne dago.
 

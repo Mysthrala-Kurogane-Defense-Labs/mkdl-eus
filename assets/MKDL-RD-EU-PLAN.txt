@@ -1,0 +1,18 @@
+TXANTILOIA · LANTEGIAN ERABILTZEKO
+
+Erantzunaren egutegia eta kostua
+Hasi eroslearen epemugatik. Gorde fitxa lantegian. Adierazi zer dagoen baieztatzeke.
+1. Zer behar da eta noiz?
+Eskaera  [eroslearen erreferentzia, eskatutako bertsioa, hizkuntza eta epemuga]
+Frogak  [erosleak zer onartzen duen, zer falta den, arduraduna eta aurreikusitako data]
+Kanpoko proba  [behar izanez gero, hornitzailea, probaren data eta akta sinatuaren entrega]
+2. Lehen agiritik bidalketara
+Epearen hasiera  [bisitaren amaiera, azken jatorrizko agiriaren kontsulta eta, hala badagokio, beharrezko eta baimendutako azken zatiaren harrera]
+Zirriborroa  [bi aldeek berretsitako hasiera-data eta lehen entrega noiz egingo den]
+Berrikuspena  [oharrak egiteko azken eguna, bertsio berrikusia eta ezustekoetarako tartea]
+Onarpena eta bidalketa  [arduraduna, barne-onarpenaren data eta bidalketa-data]
+3. Kostu osoa BEZik gabe
+Aurrekontuak  [MKDL, mantentzailea eta gainerako kostuak. Zenbatu joan-etorri bakoitza behin bakarrik]
+Guztira  [zenbateko osoa, muga eta bien arteko aldea]
+Erabakia  [jarraitu, argitu, atzeratu edo baztertu. Arrazoia, arduraduna eta data]
+Epea edo kostua egokia ez bada, berretsi aldaketak eskaera egin aurretik. Fitxak ez du lanik edo bidalketarik baimentzen.

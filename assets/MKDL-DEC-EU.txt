@@ -6,6 +6,7 @@ Erabili fitxa bana makina bakoitzeko. Lehendik dagoen aktak eskaera betetzen bad
 Eskaera  [erreferentzia, makina eta leheneratu beharreko datuak eta funtzioak]
 Irizpidea  [gehieneko denbora, baliozkotzea eta aktan jaso beharrekoa]
 Dagoen froga  [aktaren erreferentzia, data, irismena eta gabeziak]
+Eroslearen erantzuna  [aurkeztutako akta, onartua, baztertua edo erantzunaren zain, data eta mezuaren erreferentzia]
 2. Frogarik falta bada, eskatu eskaintza mantentzaileari A04 bidez
 Dokumentuen berrikuspenak eta OT Check zerbitzuak ez dute leheneratzea barne hartzen. Idatzi zenbatekoak BEZik gabe. Preziorik falta bada, utzi zehazteke.
 Mantentzailea  [prestaketa, proba, joan-etorria eta akta sinatua]
