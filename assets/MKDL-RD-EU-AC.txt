@@ -1,11 +1,12 @@
 TXANTILOIA · LANTEGIAN ERABILTZEKO
 
-Erregistroaren zatia partekatzeko baimena
-Bete orri bana partekatuko den zati bakoitzeko. Ordeztu kortxete artekoa edo idatzi «Ez dagokio». Gorde orria lantegian, daturik edo gakorik erantsi gabe. Kontratuak eta eranskinek indarrean jarraitzen dute.
+Baimenak eta itxiera
+Erabili orri bana jatorrizko agiri eta aurreikusitako zati bakoitzeko. Bete atal bakoitza dagokionean edo idatzi «Ez dagokio». Gorde orria lantegian daturik edo gakorik erantsi gabe. Kontratuak eta eranskinek indarrean jarraitzen dute.
 1. Jatorrizko agiriak erakutsi aurretik
-Enkargua eta helburua  [erreferentzia eta erantzun beharreko galdera]
+Enkargua eta helburua  [jatorrizkoaren erreferentzia, ekipoa, aldia, ikusgai dauden eremuak eta galdera]
 Baimendutako pertsonak  [nork ikusiko duen jatorrizkoa, nork jasoko duen zatia eta zertarako]
 Aurretiko akordioak  [konfidentzialtasuna eta, hala badagokio, datuak tratatzeko eranskina]
+Jatorrizkoa ikusteko baimena  [eman edo ukatu, arduraduna, data eta erabakiaren erreferentzia]
 2. Zer atera daitekeen lantegitik
 Jatorria  [ekipoa, ataza, erregistroa eta aldi zehatza]
 Edukia  [baimendutako lerroak eta eremuak, baztertutakoak eta ezkutatutako datuak]
