@@ -32,7 +32,7 @@ Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi u
 
 ## OT Check
 
-Lantegiko prozesu bat aztertuko dugu. Plan batean jasoko dituzu hornitzaile bakoitzari zer eskatu, nork har dezakeen ardura eta nola egiaztatu lana amaitu dela.
+Modalitatearen arabera, lantegiko prozesu bat edo bi aztertuko ditugu. Planak jasoko du hornitzaile bakoitzari zer eskatu, nork har dezakeen ardura eta nola egiaztatu lana amaitu dela.
 
 - START · 1.950 € + BEZa · 2 aste · Prozesu bat, gehienez 10 aktibo, 2 sare-segmentu, urruneko 2 sarbide eta 2 hornitzaile kritiko. Hasierako txostena eta emaitzak azaltzeko bilera.
 - INDUSTRIAL · 3.450 € + BEZa · 2 aste + berrikuspen bat · Gehienez 2 prozesu, 30 aktibo, 4 sare-segmentu, urruneko 4 sarbide eta 3 hornitzaile kritiko. Urruneko berrikuspena, txostena entregatu eta 10 astera.
@@ -46,7 +46,9 @@ Proba aukeratu aurretik, argitu zer txosten eskatzen duen erosleak zure software
 
 - Ahultasunen ebaluazioa · 2.950 € + BEZa · Aste bat · Modulu sinple bat. Arriskuen zerrenda, lehentasunen arabera ordenatuta, eta zuzenketa-gomendioak. Sartze-proba ez dago barne.
 - Sartze-proba mugatua · 5.450 € + BEZa · 2 aste · Konplexutasun ertaineko modulu bat. Zuzendaritzarako laburpena, txosten teknikoa eta zuzenketak egiaztatzeko irizpideak.
-- Sartze-proba zabaldua · 7.950 € + BEZa · 3 aste · Elkarri lotutako bi modulu, bertsio eta ingurune berean. Emaitza bateratuak eta azalpen-bilera.
+- Sartze-proba zabaldua · 7.950 € + BEZa · 3 aste · Elkarri lotutako bi modulu, bertsio eta ingurune berean. Zuzendaritzarako eta teknikarientzako txosten bateratuak, bertsioa, modulu bakoitzaren estaldura, salbuespenak eta aurkikuntza bakoitza ixteko irizpidea jasota. Azalpen-bilera.
 - Zuzenketen egiaztapena · 1.250 € + BEZa · Aste bat gehiago · Aukerakoa. Jatorrizko txosteneko bost aurkikuntza berrikusiko ditugu gehienez, txanda bakarrean. Bertsio zuzendua prest dagoenean hasten da. Egoera berria eranskin batean jasotzen da.
 
 Bertsio jakin baterako probak, ingurune isolatu batean eta idatzizko baimenarekin. Produkzioko sistemak eta benetako makinak kanpo geratzen dira.
+
+- [Aurrekontuak asteka](https://mkdl.eus/assets/MKDL-Eskaintzak.pdf)
