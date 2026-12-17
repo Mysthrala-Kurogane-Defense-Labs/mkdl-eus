@@ -21,6 +21,7 @@ Kontsultak eta aurrekontu-eskaerak onartzen ditut. Enkargu bakoitza idatziz baie
 - [Cookieak](https://mkdl.eus/cookies.html)
 - [Irisgarritasuna](https://mkdl.eus/accesibilidad.html)
 - [Segurtasuna](https://mkdl.eus/security-policy.html)
+- [NIS2 eta hornitzaileen urruneko sarbidea](https://mkdl.eus/blog-nis2-acceso-remoto.html)
 - [PDF](https://mkdl.eus/assets/MKDL-Zerbitzuak.pdf)
 
 ## Dokumentuen berrikuspena
