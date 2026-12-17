@@ -9,6 +9,7 @@ Kontsultak eta aurrekontu-eskaerak onartzen ditut. Enkargu bakoitza idatziz baie
 - [Dokumentuen berrikuspena](https://mkdl.eus/dokumentazioa.html)
 - [OT Check](https://mkdl.eus/ot-check.html)
 - [Software-probak](https://mkdl.eus/segurtasun-probak.html)
+- [Bloga](https://mkdl.eus/bloga.html)
 - [MKDLri buruz](https://mkdl.eus/guri-buruz.html)
 - [Kontaktua](https://mkdl.eus/kontaktua.html)
 - [Dokumentuen berrikuspenaren baldintzak](https://mkdl.eus/detalle-servicio.html)
