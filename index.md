@@ -36,9 +36,9 @@ Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi u
 
 Plantako zibersegurtasun-arriskuak identifikatzen ditugu, eta geldialdien arriskua murrizteko neurriak lehenesten. Jarduketa-plan bat jasoko duzu, neurri bakoitza egiaztatzeko arduradunekin eta frogekin.
 
-- START · 1.950 € + BEZa · 2 aste · Prozesu bat, gehienez 10 aktibo, 2 sare-segmentu, urruneko 2 sarbide eta 2 hornitzaile kritiko. Hasierako txostena eta emaitzak azaltzeko bilera.
-- INDUSTRIAL · 3.450 € + BEZa · 2 aste + berrikuspen bat · Gehienez 2 prozesu, 30 aktibo, 4 sare-segmentu, urruneko 4 sarbide eta 3 hornitzaile kritiko. Urruneko berrikuspena, txostena entregatu eta 10 astera.
-- FOLLOW UP · 4.950 € + BEZa · 2 aste + 3 berrikuspen · INDUSTRIAL aukeraren irismen bera. Urruneko hiru berrikuspen, txostena entregatu eta 13, 26 eta 39 astera.
+- Hasierako diagnostikoa · 1.950 € + BEZa · 2 aste · Prozesu bat, gehienez 10 aktibo, 2 sare-segmentu, urruneko 2 sarbide eta 2 hornitzaile kritiko. Hasierako txostena eta emaitzak azaltzeko bilera.
+- Diagnostiko zabaldua · 3.450 € + BEZa · 2 aste + berrikuspen bat · Gehienez 2 prozesu, 30 aktibo, 4 sare-segmentu, urruneko 4 sarbide eta 3 hornitzaile kritiko. Urruneko berrikuspena, txostena entregatu eta 10 astera.
+- Jarraipendun diagnostikoa · 4.950 € + BEZa · 2 aste + 3 berrikuspen · Diagnostiko zabalduaren irismen bera. Urruneko hiru berrikuspen, txostena entregatu eta 13, 26 eta 39 astera.
 
 Prezioak zentro bakarrerako dira. Bi asteko epea bisita egin eta adostutako dokumentu guztiak jaso ondoren hasten da. Joan-etorriak aparte aurrekontatzen dira.
 
@@ -47,8 +47,8 @@ Prezioak zentro bakarrerako dira. Bi asteko epea bisita egin eta adostutako doku
 Proba aukeratu aurretik, argitu zer txosten eskatzen duen erosleak zure softwarearen bertsioa onartzeko.
 
 - Ahultasunen ebaluazioa · 2.950 € + BEZa · Aste bat · Modulu sinple bat. Arriskuen zerrenda, lehentasunen arabera ordenatuta, eta zuzenketa-gomendioak. Sartze-proba ez dago barne.
-- Sartze-proba mugatua · 5.450 € + BEZa · 2 aste · Konplexutasun ertaineko modulu bat. Zuzendaritzarako laburpena, txosten teknikoa eta zuzenketak egiaztatzeko irizpideak.
-- Sartze-proba zabaldua · 7.950 € + BEZa · 3 aste · Elkarri lotutako bi modulu, bertsio eta ingurune berean. Zuzendaritzarako eta teknikarientzako txosten bateratuak, bertsioa, modulu bakoitzaren estaldura, salbuespenak eta aurkikuntza bakoitza ixteko irizpidea jasota. Azalpen-bilera.
+- Modulu bateko sartze-proba · 5.450 € + BEZa · 2 aste · Konplexutasun ertaineko modulu bat. Zuzendaritzarako laburpena, txosten teknikoa eta zuzenketak egiaztatzeko irizpideak.
+- Bi moduluko sartze-proba · 7.950 € + BEZa · 3 aste · Elkarri lotutako bi modulu, bertsio eta ingurune berean. Zuzendaritzarako eta teknikarientzako txosten bateratuak, bertsioa, modulu bakoitzaren estaldura, salbuespenak eta aurkikuntza bakoitza ixteko irizpidea jasota. Azalpen-bilera.
 - Zuzenketen egiaztapena · 1.250 € + BEZa · Aste bat gehiago · Aukerakoa. Jatorrizko txosteneko bost aurkikuntza berrikusiko ditugu gehienez, txanda bakarrean. Bertsio zuzendua prest dagoenean hasten da. Egoera berria eranskin batean jasotzen da.
 
 Bertsio jakin baterako probak, ingurune isolatu batean eta idatzizko baimenarekin. Produkzioko sistemak eta benetako makinak kanpo geratzen dira.
