@@ -7,7 +7,7 @@ Kontsultak eta aurrekontu-eskaerak onartzen ditut. Enkargu bakoitza idatziz baie
 - [Hasiera](https://mkdl.eus/)
 - [Zerbitzuak eta prezioak](https://mkdl.eus/zerbitzuak.html)
 - [Dokumentuen berrikuspena](https://mkdl.eus/dokumentazioa.html)
-- [OT Check](https://mkdl.eus/ot-check.html)
+- [Zibersegurtasun industrialaren diagnostikoa](https://mkdl.eus/ot-check.html)
 - [Software-probak](https://mkdl.eus/segurtasun-probak.html)
 - [Bloga](https://mkdl.eus/bloga.html)
 - [MKDLri buruz](https://mkdl.eus/guri-buruz.html)
@@ -32,9 +32,9 @@ Erantzun editagarria prestatuko dut zure bezeroarentzat, eta zuzendaritzarako tx
 
 Galderak eta epea aztertu ondoren zehaztuko dugu prezioa. Debabarreneko zortzi udalerritan joan-etorria barne dago.
 
-## OT Check
+## Zibersegurtasun industrialaren diagnostikoa
 
-Modalitatearen arabera, lantegiko prozesu bat edo bi aztertuko ditugu. Planak jasoko du hornitzaile bakoitzari zer eskatu, nork har dezakeen ardura eta nola egiaztatu lana amaitu dela.
+Plantako zibersegurtasun-arriskuak identifikatzen ditugu, eta geldialdien arriskua murrizteko neurriak lehenesten. Jarduketa-plan bat jasoko duzu, neurri bakoitza egiaztatzeko arduradunekin eta frogekin.
 
 - START · 1.950 € + BEZa · 2 aste · Prozesu bat, gehienez 10 aktibo, 2 sare-segmentu, urruneko 2 sarbide eta 2 hornitzaile kritiko. Hasierako txostena eta emaitzak azaltzeko bilera.
 - INDUSTRIAL · 3.450 € + BEZa · 2 aste + berrikuspen bat · Gehienez 2 prozesu, 30 aktibo, 4 sare-segmentu, urruneko 4 sarbide eta 3 hornitzaile kritiko. Urruneko berrikuspena, txostena entregatu eta 10 astera.
